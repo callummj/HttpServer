@@ -3,4 +3,9 @@ project(HttpServer)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(HttpServer main.cpp)
+include_directories(HttpServer HttpLib)
+add_executable(HttpServer main.cpp
+        Sensor.cpp
+        Sensor.h
+        Output.cpp
+        Output.h)
